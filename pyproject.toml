@@ -1,0 +1,30 @@
+[tool.poetry]
+name = "scape"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.13"
+anndata = "^0.13.3.post0"
+h5py = "^3.16.0"
+scipy = "^1.18.1"
+tqdm = "^4.70.0"
+numpy = "^2.5.2"
+matplotlib = "^3.11.2"
+scanpy = "^1.13.0"
+
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^7.4.0"
+pytest = "^9.2.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

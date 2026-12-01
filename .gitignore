@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Example data: large downloads and generated outputs (keep the folders)
+example/raw/*
+!example/raw/.gitkeep
+example/processed/*
+!example/processed/.gitkeep
